@@ -1,0 +1,80 @@
+{"question": "What is machine learning?", "answer": "Machine learning is a field of AI where models learn patterns from data to make predictions or decisions without being explicitly programmed for each rule."}
+{"question": "What is supervised learning?", "answer": "Supervised learning trains a model on labeled examples, where each input has a known target, so it can predict targets for new inputs."}
+{"question": "What is unsupervised learning?", "answer": "Unsupervised learning finds structure in unlabeled data, for example by clustering similar items or reducing dimensionality."}
+{"question": "What is reinforcement learning?", "answer": "Reinforcement learning trains an agent to take actions in an environment so that it maximizes cumulative reward through trial and error."}
+{"question": "What is overfitting?", "answer": "Overfitting happens when a model memorizes the training data, including noise, and performs poorly on new data."}
+{"question": "What is underfitting?", "answer": "Underfitting happens when a model is too simple to capture the patterns in the data, so it performs poorly even on the training set."}
+{"question": "What is the bias-variance tradeoff?", "answer": "High bias means the model is too simple and underfits, while high variance means it is too sensitive to the training data and overfits. A good model balances the two."}
+{"question": "What is regularization?", "answer": "Regularization adds a penalty or constraint, such as L1/L2 weight penalties or dropout, to discourage overly complex models and reduce overfitting."}
+{"question": "What is cross-validation?", "answer": "Cross-validation splits the data into several folds and repeatedly trains on some folds while validating on the rest, giving a more reliable estimate of generalization."}
+{"question": "Why do we split data into train, validation and test sets?", "answer": "The training set fits the model, the validation set is used to tune hyperparameters and choose models, and the test set gives a final unbiased estimate of performance."}
+{"question": "What is data leakage?", "answer": "Data leakage occurs when information from outside the training data, such as test labels or future values, leaks into training and makes evaluation results unrealistically good."}
+{"question": "What are precision and recall?", "answer": "Precision is the fraction of predicted positives that are correct, and recall is the fraction of actual positives that the model finds."}
+{"question": "What is the F1 score?", "answer": "The F1 score is the harmonic mean of precision and recall, and it is useful when classes are imbalanced."}
+{"question": "What is a confusion matrix?", "answer": "A confusion matrix is a table that counts true positives, false positives, true negatives and false negatives for a classifier."}
+{"question": "What is gradient descent?", "answer": "Gradient descent is an optimization method that repeatedly updates parameters in the direction that reduces the loss, using the gradient of the loss."}
+{"question": "What is a learning rate?", "answer": "The learning rate controls the step size of each parameter update. If it is too high training can become unstable, and if it is too low training is slow."}
+{"question": "What is feature engineering?", "answer": "Feature engineering is the process of creating, transforming or selecting input variables so that a model can learn from the data more effectively."}
+{"question": "What is a hyperparameter?", "answer": "A hyperparameter is a setting chosen before training, such as the learning rate, batch size or LoRA rank, rather than a value learned from the data."}
+{"question": "How can class imbalance be handled?", "answer": "Common approaches include resampling the data, using class weights, choosing metrics like F1 or PR-AUC instead of accuracy, and collecting more minority-class data."}
+{"question": "What is a neural network?", "answer": "A neural network is a model made of layers of connected units that transform inputs through learned weights and nonlinear activations to learn patterns."}
+{"question": "What is an activation function?", "answer": "An activation function adds nonlinearity to a neural network. Common examples are ReLU, GELU and sigmoid."}
+{"question": "What is backpropagation?", "answer": "Backpropagation computes the gradient of the loss with respect to every weight by applying the chain rule backward through the network."}
+{"question": "What is a loss function?", "answer": "A loss function measures how far the model's predictions are from the targets, and training tries to minimize it."}
+{"question": "What is the difference between an epoch, a batch and an iteration?", "answer": "An epoch is one full pass over the training data, a batch is a subset of samples processed together, and an iteration is one parameter update on one batch."}
+{"question": "What is dropout?", "answer": "Dropout randomly disables a fraction of units during training so the network cannot rely on specific neurons, which reduces overfitting."}
+{"question": "What is batch normalization?", "answer": "Batch normalization normalizes the activations of a layer over each mini-batch, which stabilizes and speeds up training."}
+{"question": "What is a convolutional neural network?", "answer": "A convolutional neural network uses filters that scan the input to detect local patterns, and it is widely used for images."}
+{"question": "What is a recurrent neural network?", "answer": "A recurrent neural network processes a sequence step by step while keeping a hidden state that carries information from earlier steps. Transformers have largely replaced it for language tasks."}
+{"question": "What is the vanishing gradient problem?", "answer": "The vanishing gradient problem occurs when gradients become extremely small in deep networks, so the early layers learn very slowly."}
+{"question": "What is the Adam optimizer?", "answer": "Adam is an optimizer that adapts the learning rate of each parameter using running averages of the gradients and the squared gradients."}
+{"question": "What is an embedding?", "answer": "An embedding is a dense vector that represents an item such as a word, token or image, so that similar items are close together in vector space."}
+{"question": "What is a token?", "answer": "A token is a small unit of text, such as a word piece or a group of characters, that a language model reads and predicts as one unit."}
+{"question": "What is a tokenizer?", "answer": "A tokenizer converts text into token IDs and back. Many models use subword methods such as byte-pair encoding."}
+{"question": "What is a transformer?", "answer": "A transformer is a neural network architecture built on self-attention that processes all tokens in parallel, and it is the basis of most modern language models."}
+{"question": "What is self-attention?", "answer": "Self-attention lets each token weigh how relevant every other token in the sequence is, so the model can capture long-range dependencies."}
+{"question": "What is positional encoding?", "answer": "Positional encoding gives a transformer information about token order, since self-attention alone has no notion of position."}
+{"question": "What is a context window?", "answer": "The context window is the maximum number of tokens a model can consider at once, including the prompt and the generated output."}
+{"question": "What is a large language model?", "answer": "A large language model is a transformer trained on massive text data to predict the next token, which lets it perform many language tasks."}
+{"question": "What is pretraining?", "answer": "Pretraining trains a model on a very large general dataset, usually with next-token prediction, before it is adapted to specific tasks."}
+{"question": "What does temperature do in text generation?", "answer": "Temperature scales the randomness of sampling: low values make outputs more deterministic and high values make them more diverse."}
+{"question": "What is top-p sampling?", "answer": "Top-p sampling, also called nucleus sampling, samples only from the smallest set of tokens whose cumulative probability exceeds p."}
+{"question": "What is a hallucination in LLMs?", "answer": "A hallucination is a fluent but false or unsupported statement produced by a language model."}
+{"question": "What is prompt engineering?", "answer": "Prompt engineering is the practice of designing instructions and examples in the input so that a model produces better outputs."}
+{"question": "What is few-shot prompting?", "answer": "Few-shot prompting includes a few examples of the task in the prompt so the model can follow the pattern without any weight updates."}
+{"question": "What is chain-of-thought prompting?", "answer": "Chain-of-thought prompting asks a model to reason step by step before answering, which often improves performance on multi-step problems."}
+{"question": "What is a KV cache?", "answer": "A KV cache stores the key and value tensors of earlier tokens during generation so they do not have to be recomputed at every step."}
+{"question": "What is a mixture of experts model?", "answer": "A mixture of experts model routes each token to a small subset of specialized sub-networks, so it has many parameters but uses only part of them for each token."}
+{"question": "What are scaling laws?", "answer": "Scaling laws describe how a model's loss improves in a predictable way as model size, data and compute increase."}
+{"question": "What is fine-tuning?", "answer": "Fine-tuning continues training a pretrained model on a smaller task-specific dataset to adapt its behavior or knowledge."}
+{"question": "What is supervised fine-tuning?", "answer": "Supervised fine-tuning trains a pretrained model on input-output examples, such as instructions and desired answers, so it learns to respond in the desired way."}
+{"question": "What is instruction tuning?", "answer": "Instruction tuning fine-tunes a model on many instruction and response pairs so that it follows user instructions more reliably."}
+{"question": "What is RLHF?", "answer": "Reinforcement learning from human feedback trains a reward model from human preference data and then optimizes the language model to produce preferred responses."}
+{"question": "What is DPO?", "answer": "Direct Preference Optimization trains a model directly on pairs of preferred and rejected responses, without a separate reward model or reinforcement learning loop."}
+{"question": "What is LoRA?", "answer": "LoRA is a parameter-efficient method that freezes the original weights and trains small low-rank matrices added to selected layers."}
+{"question": "What is QLoRA?", "answer": "QLoRA fine-tunes LoRA adapters on top of a base model quantized to 4 bits, which greatly reduces GPU memory needs."}
+{"question": "What does the rank r mean in LoRA?", "answer": "The rank r sets the size of the low-rank matrices. A higher rank adds more trainable capacity but also more parameters."}
+{"question": "What is lora_alpha?", "answer": "lora_alpha is a scaling factor applied to the LoRA update, and together with r it controls how strongly the adapter changes the base model."}
+{"question": "What is PEFT?", "answer": "Parameter-efficient fine-tuning adapts a model by training only a small number of parameters, as in LoRA, prefix tuning or adapters."}
+{"question": "What is catastrophic forgetting?", "answer": "Catastrophic forgetting is when a model loses previously learned abilities after being fine-tuned on new data."}
+{"question": "What is quantization?", "answer": "Quantization reduces the numeric precision of weights and activations, for example from 16-bit to 8-bit or 4-bit, to make a model smaller and faster."}
+{"question": "What is knowledge distillation?", "answer": "Knowledge distillation trains a smaller student model to imitate the outputs of a larger teacher model."}
+{"question": "What is gradient accumulation?", "answer": "Gradient accumulation sums gradients over several small batches before updating the weights, which simulates a larger batch size with less memory."}
+{"question": "What is mixed precision training?", "answer": "Mixed precision training uses lower-precision formats such as fp16 or bf16 for most computations while keeping some values in fp32, saving memory and time."}
+{"question": "What is RAG?", "answer": "Retrieval-augmented generation retrieves relevant documents from an external knowledge base and adds them to the prompt, so the model can answer with up-to-date, grounded information."}
+{"question": "What is a vector database?", "answer": "A vector database stores embeddings and supports fast similarity search, which is commonly used for retrieval in RAG systems."}
+{"question": "What is an AI agent?", "answer": "An AI agent is a system in which a language model decides on actions, uses tools, observes the results and repeats until a goal is reached."}
+{"question": "What is tool calling?", "answer": "Tool calling lets a model output a structured request to run an external function or API, such as search or a calculator, and then use the result in its answer."}
+{"question": "What is the Model Context Protocol?", "answer": "The Model Context Protocol is an open standard introduced by Anthropic for connecting AI applications to external tools and data sources in a consistent way."}
+{"question": "What is perplexity?", "answer": "Perplexity measures how well a language model predicts a text; a lower perplexity means the model is less surprised by the data."}
+{"question": "How can an LLM be evaluated?", "answer": "Common methods include benchmarks, task-specific test sets, human evaluation, LLM-as-a-judge, and checks of safety and robustness."}
+{"question": "What is prompt injection?", "answer": "Prompt injection is an attack in which malicious text in the input or in retrieved content tries to override a model's instructions."}
+{"question": "What is AI alignment?", "answer": "AI alignment is the effort to make AI systems behave in line with human intentions and values."}
+{"question": "What is model drift?", "answer": "Model drift is the decline in a deployed model's performance over time because the data or the environment it operates in changes."}
+{"question": "What is MLOps?", "answer": "MLOps is the set of practices for deploying, monitoring and maintaining machine learning models in production, including versioning, pipelines and automation."}
+{"question": "What are inference latency and throughput?", "answer": "Latency is the time needed to produce a response for one request, and throughput is how many requests or tokens the system can process per unit of time."}
+{"question": "Why are GPUs used for deep learning?", "answer": "GPUs have thousands of cores that perform large matrix operations in parallel, which is exactly the computation neural networks need."}
+{"question": "What is Hugging Face?", "answer": "Hugging Face is a platform and ecosystem that hosts models and datasets and provides libraries such as Transformers and PEFT."}
+{"question": "What is explainable AI?", "answer": "Explainable AI refers to methods that help people understand why a model produced a particular prediction."}
+{"question": "What is bias in AI systems?", "answer": "Bias in AI systems is systematic unfairness that often comes from skewed training data or design choices and can lead to unequal outcomes for different groups."}
+{"question": "What is a small language model?", "answer": "A small language model is a compact language model, typically from a few hundred million to a few billion parameters, that can run on modest hardware and be fine-tuned cheaply."}
